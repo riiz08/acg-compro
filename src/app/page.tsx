@@ -5,18 +5,20 @@ import { SERVICES } from "@/data/services";
 import { getFeaturedGalleryItems } from "@/data/gallery";
 import { QuoteForm } from "@/components/QuoteForm";
 import { PreFooterCTA } from "@/components/PreFooterCTA";
+import { getSeoMeta } from "@/lib/seo";
+
+const seo = getSeoMeta("/");
 
 export const metadata: Metadata = {
-  title: "Kontraktor GRC Bogor & Jabodetabek | PT Adiya Cahaya Gemilang",
-  description:
-    "PT Adiya Cahaya Gemilang adalah kontraktor GRC di Cibinong, Bogor yang melayani pembuatan dan pemasangan kubah GRC, menara masjid, kaligrafi, krawangan, lisplank, dan ornamen di seluruh Indonesia.",
+  title: seo?.title,
+  description: seo?.description,
   alternates: { canonical: "/" },
 };
 
 const SERVICE_TAGS: Record<string, string> = {
   "kubah-grc": "EXTERIOR",
   "menara-masjid": "EXTERIOR",
-  "kaligrafi-krawangan": "EXTERIOR · INTERIOR",
+  "kaligrafi-krawangan": "EXTERIOR Â· INTERIOR",
   "lisplank-kolom-cladding": "EXTERIOR",
   "ornamen-interior": "INTERIOR",
 };
@@ -39,13 +41,13 @@ export default function HomePage() {
         <div className="mx-auto grid max-w-6xl items-center gap-12 px-4 sm:px-6 lg:grid-cols-12 lg:px-8">
           <div className="lg:col-span-6">
             <p className="mb-3 text-[11px] font-semibold uppercase tracking-[0.2em] text-[var(--color-brass)]">
-              Kontraktor GRC · Cibinong, Bogor
+              Kontraktor GRC Â· Cibinong, Bogor
             </p>
             <h1 className="text-4xl font-medium leading-[1.08] tracking-tight text-[var(--color-navy)] sm:text-5xl lg:text-[54px]">
-              Kubah &amp; ornamen GRC, dicetak presisi.
+              {seo?.h1 ?? "Kubah & ornamen GRC, dicetak presisi."}
             </h1>
             <p className="mt-5 max-w-lg text-base leading-relaxed text-[var(--color-muted)]">
-              Spesialis kubah, menara, kaligrafi, krawangan, lisplank, dan ornamen untuk eksterior dan interior. Terpasang utuh, rapi, sesuai desain arsitek.
+              Spesialis kubah, menara, kaligrafi, krawangan, lisplank, dan ornamen untuk eksterior dan interior. Berbasis di Cibinong, Bogor. Melayani pengiriman dan pemasangan ke seluruh Indonesia.
             </p>
             <div className="mt-8 flex flex-wrap gap-3.5">
               <a
@@ -55,7 +57,7 @@ export default function HomePage() {
                 Minta Penawaran
               </a>
               <Link
-                href="/koleksi"
+                href="/proyek"
                 className="inline-flex items-center justify-center border border-[var(--color-navy)]/30 bg-transparent px-6 py-3.5 text-xs font-semibold uppercase tracking-wider text-[var(--color-navy)] transition-colors hover:border-[var(--color-navy)]"
               >
                 Lihat Proyek
@@ -195,7 +197,7 @@ export default function HomePage() {
               </h2>
             </div>
             <Link
-              href="/koleksi"
+              href="/proyek"
               className="inline-flex items-center justify-center border border-[var(--color-navy)]/30 px-5 py-2.5 text-xs font-semibold uppercase tracking-wider text-[var(--color-navy)] transition-colors hover:border-[var(--color-navy)]"
             >
               Lihat Semua Proyek
@@ -206,7 +208,7 @@ export default function HomePage() {
             {featuredPhotos.map((item) => (
               <Link
                 key={item.id}
-                href={`/koleksi/${item.category}`}
+                href={`/proyek/${item.category}`}
                 className="group mb-5 block break-inside-avoid"
               >
                 <div className="overflow-hidden bg-neutral-100">

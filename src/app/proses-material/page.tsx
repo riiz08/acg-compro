@@ -3,11 +3,13 @@ import Link from "next/link";
 import { CheckCircle2, ArrowRight } from "lucide-react";
 import { Breadcrumb } from "@/components/Breadcrumb";
 import { PreFooterCTA } from "@/components/PreFooterCTA";
+import { getSeoMeta } from "@/lib/seo";
+
+const seo = getSeoMeta("/proses-material");
 
 export const metadata: Metadata = {
-  title: "Proses Produksi & Material GRC | PT Adiya Cahaya Gemilang",
-  description:
-    "Mengenal komposisi material GRC (Glassfiber Reinforced Concrete) dan tahapan produksi hingga pemasangan di PT Adiya Cahaya Gemilang, Cibinong, Bogor.",
+  title: seo?.title,
+  description: seo?.description,
   alternates: { canonical: "/proses-material" },
 };
 
@@ -45,7 +47,7 @@ export default function ProsesMaterialPage() {
             Standar Kerja
           </p>
           <h1 className="mt-2 text-4xl font-medium text-[var(--color-navy)] sm:text-5xl">
-            Proses Produksi &amp; Material GRC
+            {seo?.h1 ?? "Proses Produksi & Material GRC"}
           </h1>
           <p className="mt-4 text-base leading-relaxed text-[var(--color-muted)]">
             Glassfiber Reinforced Concrete (GRC) adalah material komposit berbasis semen yang diperkuat dengan serat kaca tahan alkali. Material ini dirancang untuk menghasilkan elemen arsitektural yang lebih ringan dibanding beton konvensional, namun tetap kokoh dan tahan terhadap perubahan cuaca tropis.
@@ -109,7 +111,7 @@ export default function ProsesMaterialPage() {
 
         <div className="flex flex-wrap gap-4">
           <Link
-            href="/koleksi/proses-pemasangan"
+            href="/proyek/proses-pemasangan"
             className="inline-flex items-center gap-2 bg-[var(--color-navy)] px-5 py-3 text-xs font-semibold uppercase tracking-wider text-white hover:bg-[var(--color-navy-dark)]"
           >
             Lihat Dokumentasi Pemasangan <ArrowRight className="h-4 w-4" aria-hidden="true" />

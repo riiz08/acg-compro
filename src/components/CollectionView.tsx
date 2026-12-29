@@ -24,11 +24,11 @@ export function CollectionView({ categorySlug, currentPage }: CollectionViewProp
   const startIndex = (safePage - 1) * ITEMS_PER_PAGE;
   const paginatedItems = allItems.slice(startIndex, startIndex + ITEMS_PER_PAGE);
 
-  const basePath = categorySlug ? `/koleksi/${categorySlug}` : "/koleksi";
+  const basePath = categorySlug ? `/proyek/${categorySlug}` : "/proyek";
   const pageUrl = (page: number) => (page <= 1 ? basePath : `${basePath}/halaman/${page}`);
 
   const breadcrumbItems = categoryMeta
-    ? [{ label: "Proyek", href: "/koleksi" }, { label: categoryMeta.label }]
+    ? [{ label: "Proyek", href: "/proyek" }, { label: categoryMeta.label }]
     : [{ label: "Proyek" }];
 
   return (
@@ -41,7 +41,7 @@ export function CollectionView({ categorySlug, currentPage }: CollectionViewProp
             Proyek
           </p>
           <h1 className="mt-2 text-4xl font-medium text-[var(--color-navy)] sm:text-5xl">
-            {categoryMeta ? categoryMeta.h1 : "Galeri proyek kami"}
+            {categoryMeta ? categoryMeta.h1 : "Galeri Proyek GRC Kami"}
           </h1>
 
           {categoryMeta ? (
@@ -69,7 +69,7 @@ export function CollectionView({ categorySlug, currentPage }: CollectionViewProp
         {/* Filter Kategori */}
         <nav aria-label="Filter kategori proyek" className="mb-10 flex flex-wrap gap-2">
           <Link
-            href="/koleksi"
+            href="/proyek"
             className={`px-3.5 py-2 text-[11px] font-semibold uppercase tracking-wider transition-colors ${
               !categorySlug
                 ? "bg-[var(--color-navy)] text-white"
@@ -83,7 +83,7 @@ export function CollectionView({ categorySlug, currentPage }: CollectionViewProp
             return (
               <Link
                 key={cat.slug}
-                href={`/koleksi/${cat.slug}`}
+                href={`/proyek/${cat.slug}`}
                 className={`px-3.5 py-2 text-[11px] font-semibold uppercase tracking-wider transition-colors ${
                   isActive
                     ? "bg-[var(--color-navy)] text-white"

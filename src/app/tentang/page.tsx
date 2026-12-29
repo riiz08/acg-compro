@@ -4,11 +4,13 @@ import { MapPin, Globe, ArrowRight } from "lucide-react";
 import { COMPANY } from "@/data/company";
 import { Breadcrumb } from "@/components/Breadcrumb";
 import { PreFooterCTA } from "@/components/PreFooterCTA";
+import { getSeoMeta } from "@/lib/seo";
+
+const seo = getSeoMeta("/tentang");
 
 export const metadata: Metadata = {
-  title: "Tentang PT Adiya Cahaya Gemilang | Kontraktor GRC Cibinong, Bogor",
-  description:
-    "Profil PT Adiya Cahaya Gemilang, kontraktor dan produsen GRC di Cibinong, Kabupaten Bogor yang melayani pembuatan kubah, menara, kaligrafi, krawangan, lisplank, dan ornamen di seluruh Indonesia.",
+  title: seo?.title,
+  description: seo?.description,
   alternates: { canonical: "/tentang" },
 };
 
@@ -24,11 +26,11 @@ export default function TentangPage() {
               Profil Perusahaan
             </p>
             <h1 className="mt-2 text-4xl font-medium text-[var(--color-navy)] sm:text-5xl">
-              {COMPANY.name}
+              {seo?.h1 ?? COMPANY.name}
             </h1>
             <div className="mt-6 space-y-4 text-base leading-relaxed text-[var(--color-muted)]">
               <p>
-                {COMPANY.name} adalah perusahaan kontraktor dan produsen elemen arsitektural berbahan Glassfiber Reinforced Concrete (GRC) yang berlokasi di Cibinong, Kabupaten Bogor, Jawa Barat.
+                {COMPANY.name} adalah perusahaan kontraktor dan produsen elemen arsitektural berbahan Glassfiber Reinforced Concrete (GRC). Berbasis di Cibinong, Bogor. Melayani pengiriman dan pemasangan ke seluruh Indonesia.
               </p>
               <p>
                 Kami berfokus pada pengerjaan kubah masjid GRC, menara masjid, panel kaligrafi dan krawangan, lisplank, selubung kolom, cladding fasad, serta ornamen interior dan eksterior secara custom sesuai kebutuhan proyek.

@@ -7,6 +7,15 @@ import { ALL_GALLERY_ITEMS } from "@/data/gallery";
 import { COMPANY } from "@/data/company";
 import { Breadcrumb } from "@/components/Breadcrumb";
 import { QuoteForm } from "@/components/QuoteForm";
+import { getSeoMeta } from "@/lib/seo";
+
+const SEO_PATH_MAP: Record<string, string> = {
+  "kubah-grc": "/layanan/kubah-grc",
+  "menara-masjid": "/layanan/menara-masjid-grc",
+  "kaligrafi-krawangan": "/layanan/kaligrafi-krawangan-grc",
+  "lisplank-kolom-cladding": "/layanan/lisplank-kolom-cladding-grc",
+  "ornamen-interior": "/layanan/ornamen-interior-grc",
+};
 
 interface PageProps {
   params: Promise<{ slug: string }>;
@@ -20,10 +29,11 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   const { slug } = await params;
   const service = getServiceBySlug(slug);
   if (!service) return {};
+  const seo = getSeoMeta(SEO_PATH_MAP[slug] ?? `/layanan/${slug}`);
 
   return {
-    title: service.seoTitle,
-    description: service.metaDescription,
+    title: seo?.title ?? service.seoTitle,
+    description: seo?.description ?? service.metaDescription,
     alternates: { canonical: `/layanan/${service.slug}` },
   };
 }
@@ -32,6 +42,7 @@ export default async function ServiceDetailPage({ params }: PageProps) {
   const { slug } = await params;
   const service = getServiceBySlug(slug);
   if (!service) notFound();
+  const seo = getSeoMeta(SEO_PATH_MAP[slug] ?? `/layanan/${slug}`);
 
   const relatedPhotos = ALL_GALLERY_ITEMS.filter((item) =>
     service.galleryCategories.includes(item.category)
@@ -72,7 +83,7 @@ export default async function ServiceDetailPage({ params }: PageProps) {
             Layanan GRC Custom
           </p>
           <h1 className="mt-2 text-4xl font-medium text-[var(--color-navy)] sm:text-5xl">
-            {service.h1}
+            {seo?.h1 ?? service.h1}
           </h1>
           <div className="mt-6 space-y-4 text-base leading-relaxed text-[var(--color-muted)]">
             {service.introParagraphs.map((p, idx) => (

@@ -12,7 +12,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const staticRoutes = [
     "",
     "/layanan",
-    "/koleksi",
+    "/proyek",
     "/proses-material",
     "/tentang",
     "/kontak",
@@ -31,7 +31,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   }));
 
   const collectionRoutes = GALLERY_CATEGORIES.map((c) => ({
-    url: `${baseUrl}/koleksi/${c.slug}/`,
+    url: `${baseUrl}/proyek/${c.slug}/`,
     lastModified: now,
     changeFrequency: "monthly" as const,
     priority: 0.8,

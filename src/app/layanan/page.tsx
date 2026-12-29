@@ -3,11 +3,13 @@ import Link from "next/link";
 import { SERVICES } from "@/data/services";
 import { Breadcrumb } from "@/components/Breadcrumb";
 import { PreFooterCTA } from "@/components/PreFooterCTA";
+import { getSeoMeta } from "@/lib/seo";
+
+const seo = getSeoMeta("/layanan");
 
 export const metadata: Metadata = {
-  title: "Layanan Kontraktor GRC | PT Adiya Cahaya Gemilang",
-  description:
-    "Layanan produksi dan pemasangan GRC oleh PT Adiya Cahaya Gemilang: kubah GRC, menara masjid, kaligrafi & krawangan, lisplank, kolom, cladding, serta ornamen interior.",
+  title: seo?.title,
+  description: seo?.description,
   alternates: { canonical: "/layanan" },
 };
 
@@ -30,7 +32,7 @@ export default function LayananIndexPage() {
             Layanan
           </p>
           <h1 className="mt-2 text-4xl font-medium text-[var(--color-navy)] sm:text-5xl">
-            Layanan GRC untuk exterior &amp; interior
+            {seo?.h1 ?? "Layanan GRC untuk exterior & interior"}
           </h1>
           <p className="mt-4 text-base leading-relaxed text-[var(--color-muted)]">
             Dari kubah masjid hingga ornamen interior, semua dibuat custom sesuai desain dan dikirim dalam modul siap pasang.

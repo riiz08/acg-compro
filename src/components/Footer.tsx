@@ -40,7 +40,7 @@ export function Footer() {
             </h3>
             <ul className="space-y-2 text-xs text-white/70">
               <li>
-                <Link href="/koleksi" className="hover:text-[var(--color-brass-light)]">
+                <Link href="/proyek" className="hover:text-[var(--color-brass-light)]">
                   Koleksi Proyek
                 </Link>
               </li>
@@ -107,9 +107,9 @@ export function Footer() {
         </div>
 
         <div className="mt-10 border-t border-white/10 pt-6 text-center text-xs text-white/50 sm:flex sm:items-center sm:justify-between sm:text-left">
-          <p>&copy; {currentYear} {COMPANY.name} · Cibinong, Bogor</p>
+          <p>&copy; {currentYear} {COMPANY.name} Â· Cibinong, Bogor</p>
           <p className="mt-1 sm:mt-0">
-            {COMPANY.contact.whatsappPrimaryDisplay} · {COMPANY.contact.email}
+            {COMPANY.contact.whatsappPrimaryDisplay} Â· {COMPANY.contact.email}
           </p>
         </div>
       </div>

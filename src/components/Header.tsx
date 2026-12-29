@@ -9,7 +9,7 @@ import { COMPANY } from "@/data/company";
 const NAV_LINKS = [
   { href: "/", label: "Beranda" },
   { href: "/layanan", label: "Layanan" },
-  { href: "/koleksi", label: "Proyek" },
+  { href: "/proyek", label: "Proyek" },
   { href: "/proses-material", label: "Proses & Material" },
   { href: "/tentang", label: "Tentang" },
   { href: "/kontak", label: "Kontak" },

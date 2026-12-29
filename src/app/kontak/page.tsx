@@ -3,11 +3,13 @@ import { MapPin, Phone, Mail, Globe } from "lucide-react";
 import { COMPANY, getWhatsAppUrl } from "@/data/company";
 import { Breadcrumb } from "@/components/Breadcrumb";
 import { QuoteForm } from "@/components/QuoteForm";
+import { getSeoMeta } from "@/lib/seo";
+
+const seo = getSeoMeta("/kontak");
 
 export const metadata: Metadata = {
-  title: "Kontak & Permintaan Penawaran GRC | PT Adiya Cahaya Gemilang",
-  description:
-    "Hubungi PT Adiya Cahaya Gemilang di Cibinong, Bogor untuk konsultasi dan penawaran kubah GRC, menara masjid, kaligrafi, krawangan, lisplank, dan ornamen.",
+  title: seo?.title,
+  description: seo?.description,
   alternates: { canonical: "/kontak" },
 };
 
@@ -21,10 +23,10 @@ export default function KontakPage() {
           Hubungi Kami
         </p>
         <h1 className="mt-2 text-4xl font-medium text-[var(--color-navy)] sm:text-5xl">
-          Konsultasi &amp; Permintaan Penawaran
+          {seo?.h1 ?? "Konsultasi & Permintaan Penawaran"}
         </h1>
         <p className="mt-4 text-base leading-relaxed text-[var(--color-muted)]">
-          Silakan hubungi tim kami melalui WhatsApp, email, atau formulir penawaran di bawah ini untuk mendiskusikan kebutuhan proyek GRC Anda.
+          Berbasis di Cibinong, Bogor. Melayani pengiriman dan pemasangan ke seluruh Indonesia. Silakan hubungi tim kami melalui WhatsApp, email, atau formulir penawaran di bawah ini untuk mendiskusikan kebutuhan proyek GRC Anda.
         </p>
       </header>
 
