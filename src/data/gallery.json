@@ -1,0 +1,732 @@
+[
+    {
+        "id":  "kubah-01",
+        "src":  "/images/photos/kubah/kubah-01.jpg",
+        "category":  "kubah",
+        "caption":  "Kubah GRC",
+        "projectName":  null,
+        "location":  null,
+        "width":  528,
+        "height":  476
+    },
+    {
+        "id":  "kubah-02",
+        "src":  "/images/photos/kubah/kubah-02.jpg",
+        "category":  "kubah",
+        "caption":  "Kubah GRC",
+        "projectName":  null,
+        "location":  null,
+        "width":  509,
+        "height":  679
+    },
+    {
+        "id":  "kubah-03",
+        "src":  "/images/photos/kubah/kubah-03.jpg",
+        "category":  "kubah",
+        "caption":  "Kubah GRC",
+        "projectName":  null,
+        "location":  null,
+        "width":  292,
+        "height":  390
+    },
+    {
+        "id":  "kubah-04",
+        "src":  "/images/photos/kubah/kubah-04.jpg",
+        "category":  "kubah",
+        "caption":  "Kubah GRC",
+        "projectName":  null,
+        "location":  null,
+        "width":  252,
+        "height":  336
+    },
+    {
+        "id":  "kubah-05",
+        "src":  "/images/photos/kubah/kubah-05.jpg",
+        "category":  "kubah",
+        "caption":  "Kubah GRC",
+        "projectName":  null,
+        "location":  null,
+        "width":  448,
+        "height":  595
+    },
+    {
+        "id":  "kubah-06",
+        "src":  "/images/photos/kubah/kubah-06.jpg",
+        "category":  "kubah",
+        "caption":  "Kubah GRC",
+        "projectName":  null,
+        "location":  null,
+        "width":  1200,
+        "height":  697
+    },
+    {
+        "id":  "masjid-lengkap-01",
+        "src":  "/images/photos/masjid-lengkap/masjid-lengkap-01.png",
+        "category":  "masjid-lengkap",
+        "caption":  "Masjid dengan kubah dan menara GRC",
+        "projectName":  null,
+        "location":  null,
+        "width":  1124,
+        "height":  1200
+    },
+    {
+        "id":  "masjid-lengkap-02",
+        "src":  "/images/photos/masjid-lengkap/masjid-lengkap-02.png",
+        "category":  "masjid-lengkap",
+        "caption":  "Masjid dengan kubah dan menara GRC",
+        "projectName":  null,
+        "location":  null,
+        "width":  839,
+        "height":  1045
+    },
+    {
+        "id":  "masjid-lengkap-03",
+        "src":  "/images/photos/masjid-lengkap/masjid-lengkap-03.jpg",
+        "category":  "masjid-lengkap",
+        "caption":  "Masjid dengan kubah dan menara GRC",
+        "projectName":  null,
+        "location":  null,
+        "width":  646,
+        "height":  362
+    },
+    {
+        "id":  "masjid-lengkap-04",
+        "src":  "/images/photos/masjid-lengkap/masjid-lengkap-04.jpg",
+        "category":  "masjid-lengkap",
+        "caption":  "Masjid dengan kubah dan menara GRC",
+        "projectName":  null,
+        "location":  null,
+        "width":  631,
+        "height":  1013
+    },
+    {
+        "id":  "masjid-lengkap-05",
+        "src":  "/images/photos/masjid-lengkap/masjid-lengkap-05.jpg",
+        "category":  "masjid-lengkap",
+        "caption":  "Masjid dengan kubah dan menara GRC",
+        "projectName":  null,
+        "location":  null,
+        "width":  1824,
+        "height":  1098
+    },
+    {
+        "id":  "masjid-lengkap-06",
+        "src":  "/images/photos/masjid-lengkap/masjid-lengkap-06.jpg",
+        "category":  "masjid-lengkap",
+        "caption":  "Masjid dengan kubah dan menara GRC",
+        "projectName":  null,
+        "location":  null,
+        "width":  720,
+        "height":  612
+    },
+    {
+        "id":  "masjid-lengkap-07",
+        "src":  "/images/photos/masjid-lengkap/masjid-lengkap-07.jpg",
+        "category":  "masjid-lengkap",
+        "caption":  "Masjid dengan kubah dan menara GRC",
+        "projectName":  null,
+        "location":  null,
+        "width":  640,
+        "height":  544
+    },
+    {
+        "id":  "masjid-lengkap-08",
+        "src":  "/images/photos/masjid-lengkap/masjid-lengkap-08.jpg",
+        "category":  "masjid-lengkap",
+        "caption":  "Masjid dengan kubah dan menara GRC",
+        "projectName":  null,
+        "location":  null,
+        "width":  1280,
+        "height":  349
+    },
+    {
+        "id":  "masjid-lengkap-09",
+        "src":  "/images/photos/masjid-lengkap/masjid-lengkap-09.jpg",
+        "category":  "masjid-lengkap",
+        "caption":  "Masjid dengan kubah dan menara GRC",
+        "projectName":  null,
+        "location":  null,
+        "width":  780,
+        "height":  1040
+    },
+    {
+        "id":  "masjid-lengkap-10",
+        "src":  "/images/photos/masjid-lengkap/masjid-lengkap-10.png",
+        "category":  "masjid-lengkap",
+        "caption":  "Masjid dengan kubah dan menara GRC",
+        "projectName":  null,
+        "location":  null,
+        "width":  501,
+        "height":  708
+    },
+    {
+        "id":  "masjid-lengkap-11",
+        "src":  "/images/photos/masjid-lengkap/masjid-lengkap-11.png",
+        "category":  "masjid-lengkap",
+        "caption":  "Masjid dengan kubah dan menara GRC",
+        "projectName":  null,
+        "location":  null,
+        "width":  1600,
+        "height":  1200
+    },
+    {
+        "id":  "menara-01",
+        "src":  "/images/photos/menara/menara-01.png",
+        "category":  "menara",
+        "caption":  "Menara masjid GRC",
+        "projectName":  null,
+        "location":  null,
+        "width":  504,
+        "height":  637
+    },
+    {
+        "id":  "menara-02",
+        "src":  "/images/photos/menara/menara-02.jpg",
+        "category":  "menara",
+        "caption":  "Menara masjid GRC",
+        "projectName":  null,
+        "location":  null,
+        "width":  1080,
+        "height":  1317
+    },
+    {
+        "id":  "menara-03",
+        "src":  "/images/photos/menara/menara-03.jpg",
+        "category":  "menara",
+        "caption":  "Menara masjid GRC",
+        "projectName":  null,
+        "location":  null,
+        "width":  1117,
+        "height":  1362
+    },
+    {
+        "id":  "menara-04",
+        "src":  "/images/photos/menara/menara-04.jpg",
+        "category":  "menara",
+        "caption":  "Menara masjid GRC",
+        "projectName":  null,
+        "location":  null,
+        "width":  741,
+        "height":  1189
+    },
+    {
+        "id":  "menara-05",
+        "src":  "/images/photos/menara/menara-05.jpg",
+        "category":  "menara",
+        "caption":  "Menara masjid GRC",
+        "projectName":  null,
+        "location":  null,
+        "width":  323,
+        "height":  518
+    },
+    {
+        "id":  "kaligrafi-krawangan-01",
+        "src":  "/images/photos/kaligrafi-krawangan/kaligrafi-krawangan-01.jpg",
+        "category":  "kaligrafi-krawangan",
+        "caption":  "Kaligrafi dan krawangan GRC",
+        "projectName":  null,
+        "location":  null,
+        "width":  1083,
+        "height":  914
+    },
+    {
+        "id":  "kaligrafi-krawangan-02",
+        "src":  "/images/photos/kaligrafi-krawangan/kaligrafi-krawangan-02.jpg",
+        "category":  "kaligrafi-krawangan",
+        "caption":  "Kaligrafi dan krawangan GRC",
+        "projectName":  null,
+        "location":  null,
+        "width":  902,
+        "height":  978
+    },
+    {
+        "id":  "kaligrafi-krawangan-03",
+        "src":  "/images/photos/kaligrafi-krawangan/kaligrafi-krawangan-03.jpg",
+        "category":  "kaligrafi-krawangan",
+        "caption":  "Kaligrafi dan krawangan GRC",
+        "projectName":  null,
+        "location":  null,
+        "width":  1088,
+        "height":  1180
+    },
+    {
+        "id":  "kaligrafi-krawangan-04",
+        "src":  "/images/photos/kaligrafi-krawangan/kaligrafi-krawangan-04.jpg",
+        "category":  "kaligrafi-krawangan",
+        "caption":  "Kaligrafi dan krawangan GRC",
+        "projectName":  null,
+        "location":  null,
+        "width":  1088,
+        "height":  559
+    },
+    {
+        "id":  "kaligrafi-krawangan-05",
+        "src":  "/images/photos/kaligrafi-krawangan/kaligrafi-krawangan-05.jpg",
+        "category":  "kaligrafi-krawangan",
+        "caption":  "Kaligrafi dan krawangan GRC",
+        "projectName":  null,
+        "location":  null,
+        "width":  1088,
+        "height":  559
+    },
+    {
+        "id":  "kaligrafi-krawangan-06",
+        "src":  "/images/photos/kaligrafi-krawangan/kaligrafi-krawangan-06.jpg",
+        "category":  "kaligrafi-krawangan",
+        "caption":  "Kaligrafi dan krawangan GRC",
+        "projectName":  null,
+        "location":  null,
+        "width":  388,
+        "height":  579
+    },
+    {
+        "id":  "kaligrafi-krawangan-07",
+        "src":  "/images/photos/kaligrafi-krawangan/kaligrafi-krawangan-07.jpg",
+        "category":  "kaligrafi-krawangan",
+        "caption":  "Kaligrafi dan krawangan GRC",
+        "projectName":  null,
+        "location":  null,
+        "width":  408,
+        "height":  584
+    },
+    {
+        "id":  "kaligrafi-krawangan-08",
+        "src":  "/images/photos/kaligrafi-krawangan/kaligrafi-krawangan-08.jpg",
+        "category":  "kaligrafi-krawangan",
+        "caption":  "Kaligrafi dan krawangan GRC",
+        "projectName":  null,
+        "location":  null,
+        "width":  470,
+        "height":  703
+    },
+    {
+        "id":  "kaligrafi-krawangan-09",
+        "src":  "/images/photos/kaligrafi-krawangan/kaligrafi-krawangan-09.jpg",
+        "category":  "kaligrafi-krawangan",
+        "caption":  "Kaligrafi dan krawangan GRC",
+        "projectName":  null,
+        "location":  null,
+        "width":  563,
+        "height":  394
+    },
+    {
+        "id":  "interior-01",
+        "src":  "/images/photos/interior/interior-01.png",
+        "category":  "interior",
+        "caption":  "Ornamen interior GRC",
+        "projectName":  null,
+        "location":  null,
+        "width":  508,
+        "height":  635
+    },
+    {
+        "id":  "interior-02",
+        "src":  "/images/photos/interior/interior-02.jpg",
+        "category":  "interior",
+        "caption":  "Ornamen interior GRC",
+        "projectName":  null,
+        "location":  null,
+        "width":  509,
+        "height":  677
+    },
+    {
+        "id":  "interior-03",
+        "src":  "/images/photos/interior/interior-03.jpg",
+        "category":  "interior",
+        "caption":  "Ornamen interior GRC",
+        "projectName":  null,
+        "location":  null,
+        "width":  678,
+        "height":  510
+    },
+    {
+        "id":  "interior-04",
+        "src":  "/images/photos/interior/interior-04.jpg",
+        "category":  "interior",
+        "caption":  "Ornamen interior GRC",
+        "projectName":  null,
+        "location":  null,
+        "width":  719,
+        "height":  720
+    },
+    {
+        "id":  "interior-05",
+        "src":  "/images/photos/interior/interior-05.jpg",
+        "category":  "interior",
+        "caption":  "Ornamen interior GRC",
+        "projectName":  null,
+        "location":  null,
+        "width":  337,
+        "height":  338
+    },
+    {
+        "id":  "interior-06",
+        "src":  "/images/photos/interior/interior-06.jpg",
+        "category":  "interior",
+        "caption":  "Ornamen interior GRC",
+        "projectName":  null,
+        "location":  null,
+        "width":  500,
+        "height":  500
+    },
+    {
+        "id":  "interior-07",
+        "src":  "/images/photos/interior/interior-07.jpg",
+        "category":  "interior",
+        "caption":  "Ornamen interior GRC",
+        "projectName":  null,
+        "location":  null,
+        "width":  952,
+        "height":  768
+    },
+    {
+        "id":  "interior-08",
+        "src":  "/images/photos/interior/interior-08.jpg",
+        "category":  "interior",
+        "caption":  "Ornamen interior GRC",
+        "projectName":  null,
+        "location":  null,
+        "width":  930,
+        "height":  750
+    },
+    {
+        "id":  "interior-09",
+        "src":  "/images/photos/interior/interior-09.jpg",
+        "category":  "interior",
+        "caption":  "Ornamen interior GRC",
+        "projectName":  null,
+        "location":  null,
+        "width":  1093,
+        "height":  881
+    },
+    {
+        "id":  "interior-10",
+        "src":  "/images/photos/interior/interior-10.jpg",
+        "category":  "interior",
+        "caption":  "Ornamen interior GRC",
+        "projectName":  null,
+        "location":  null,
+        "width":  952,
+        "height":  768
+    },
+    {
+        "id":  "interior-11",
+        "src":  "/images/photos/interior/interior-11.jpg",
+        "category":  "interior",
+        "caption":  "Ornamen interior GRC",
+        "projectName":  null,
+        "location":  null,
+        "width":  864,
+        "height":  1152
+    },
+    {
+        "id":  "interior-12",
+        "src":  "/images/photos/interior/interior-12.jpg",
+        "category":  "interior",
+        "caption":  "Ornamen interior GRC",
+        "projectName":  null,
+        "location":  null,
+        "width":  534,
+        "height":  712
+    },
+    {
+        "id":  "interior-13",
+        "src":  "/images/photos/interior/interior-13.jpg",
+        "category":  "interior",
+        "caption":  "Ornamen interior GRC",
+        "projectName":  null,
+        "location":  null,
+        "width":  443,
+        "height":  332
+    },
+    {
+        "id":  "fasad-eksterior-01",
+        "src":  "/images/photos/fasad-eksterior/fasad-eksterior-01.png",
+        "category":  "fasad-eksterior",
+        "caption":  "Fasad dan ornamen eksterior",
+        "projectName":  null,
+        "location":  null,
+        "width":  480,
+        "height":  502
+    },
+    {
+        "id":  "fasad-eksterior-02",
+        "src":  "/images/photos/fasad-eksterior/fasad-eksterior-02.jpg",
+        "category":  "fasad-eksterior",
+        "caption":  "Fasad dan ornamen eksterior",
+        "projectName":  null,
+        "location":  null,
+        "width":  528,
+        "height":  475
+    },
+    {
+        "id":  "fasad-eksterior-03",
+        "src":  "/images/photos/fasad-eksterior/fasad-eksterior-03.jpg",
+        "category":  "fasad-eksterior",
+        "caption":  "Fasad dan ornamen eksterior",
+        "projectName":  null,
+        "location":  null,
+        "width":  1080,
+        "height":  1440
+    },
+    {
+        "id":  "fasad-eksterior-04",
+        "src":  "/images/photos/fasad-eksterior/fasad-eksterior-04.jpg",
+        "category":  "fasad-eksterior",
+        "caption":  "Fasad dan ornamen eksterior",
+        "projectName":  null,
+        "location":  null,
+        "width":  866,
+        "height":  1155
+    },
+    {
+        "id":  "fasad-eksterior-05",
+        "src":  "/images/photos/fasad-eksterior/fasad-eksterior-05.jpg",
+        "category":  "fasad-eksterior",
+        "caption":  "Fasad dan ornamen eksterior",
+        "projectName":  null,
+        "location":  null,
+        "width":  640,
+        "height":  1363
+    },
+    {
+        "id":  "fasad-eksterior-06",
+        "src":  "/images/photos/fasad-eksterior/fasad-eksterior-06.jpg",
+        "category":  "fasad-eksterior",
+        "caption":  "Fasad dan ornamen eksterior",
+        "projectName":  null,
+        "location":  null,
+        "width":  441,
+        "height":  933
+    },
+    {
+        "id":  "fasad-eksterior-07",
+        "src":  "/images/photos/fasad-eksterior/fasad-eksterior-07.jpg",
+        "category":  "fasad-eksterior",
+        "caption":  "Fasad dan ornamen eksterior",
+        "projectName":  null,
+        "location":  null,
+        "width":  738,
+        "height":  752
+    },
+    {
+        "id":  "proses-pemasangan-01",
+        "src":  "/images/photos/proses-pemasangan/proses-pemasangan-01.jpg",
+        "category":  "proses-pemasangan",
+        "caption":  "Proses pengerjaan dan pemasangan",
+        "projectName":  null,
+        "location":  null,
+        "width":  1179,
+        "height":  1490
+    },
+    {
+        "id":  "proses-pemasangan-02",
+        "src":  "/images/photos/proses-pemasangan/proses-pemasangan-02.jpg",
+        "category":  "proses-pemasangan",
+        "caption":  "Proses pengerjaan dan pemasangan",
+        "projectName":  null,
+        "location":  null,
+        "width":  836,
+        "height":  820
+    },
+    {
+        "id":  "proses-pemasangan-03",
+        "src":  "/images/photos/proses-pemasangan/proses-pemasangan-03.jpg",
+        "category":  "proses-pemasangan",
+        "caption":  "Proses pengerjaan dan pemasangan",
+        "projectName":  null,
+        "location":  null,
+        "width":  836,
+        "height":  820
+    },
+    {
+        "id":  "proses-pemasangan-04",
+        "src":  "/images/photos/proses-pemasangan/proses-pemasangan-04.jpg",
+        "category":  "proses-pemasangan",
+        "caption":  "Proses pengerjaan dan pemasangan",
+        "projectName":  null,
+        "location":  null,
+        "width":  576,
+        "height":  642
+    },
+    {
+        "id":  "proses-pemasangan-05",
+        "src":  "/images/photos/proses-pemasangan/proses-pemasangan-05.jpg",
+        "category":  "proses-pemasangan",
+        "caption":  "Proses pengerjaan dan pemasangan",
+        "projectName":  null,
+        "location":  null,
+        "width":  426,
+        "height":  299
+    },
+    {
+        "id":  "proses-pemasangan-06",
+        "src":  "/images/photos/proses-pemasangan/proses-pemasangan-06.jpg",
+        "category":  "proses-pemasangan",
+        "caption":  "Proses pengerjaan dan pemasangan",
+        "projectName":  null,
+        "location":  null,
+        "width":  437,
+        "height":  306
+    },
+    {
+        "id":  "proses-pemasangan-07",
+        "src":  "/images/photos/proses-pemasangan/proses-pemasangan-07.jpg",
+        "category":  "proses-pemasangan",
+        "caption":  "Proses pengerjaan dan pemasangan",
+        "projectName":  null,
+        "location":  null,
+        "width":  400,
+        "height":  674
+    },
+    {
+        "id":  "proses-pemasangan-08",
+        "src":  "/images/photos/proses-pemasangan/proses-pemasangan-08.jpg",
+        "category":  "proses-pemasangan",
+        "caption":  "Proses pengerjaan dan pemasangan",
+        "projectName":  null,
+        "location":  null,
+        "width":  299,
+        "height":  504
+    },
+    {
+        "id":  "material-01",
+        "src":  "/images/photos/material/material-01.jpg",
+        "category":  "material",
+        "caption":  "Bahan: fibre glass",
+        "projectName":  null,
+        "location":  null,
+        "width":  750,
+        "height":  500
+    },
+    {
+        "id":  "material-02",
+        "src":  "/images/photos/material/material-02.jpg",
+        "category":  "material",
+        "caption":  "Bahan: semen",
+        "projectName":  null,
+        "location":  null,
+        "width":  750,
+        "height":  450
+    },
+    {
+        "id":  "material-03",
+        "src":  "/images/photos/material/material-03.jpg",
+        "category":  "material",
+        "caption":  "Bahan: pasir",
+        "projectName":  null,
+        "location":  null,
+        "width":  1038,
+        "height":  502
+    },
+    {
+        "id":  "material-04",
+        "src":  "/images/photos/material/material-04.jpg",
+        "category":  "material",
+        "caption":  "Bahan: air",
+        "projectName":  null,
+        "location":  null,
+        "width":  640,
+        "height":  310
+    },
+    {
+        "id":  "dekorasi-langit-01",
+        "src":  "/images/photos/_abaikan-dekorasi-langit/dekorasi-langit-01.jpg",
+        "category":  "_abaikan-dekorasi-langit",
+        "caption":  "(background langit, jangan dipakai sebagai foto proyek)",
+        "projectName":  null,
+        "location":  null,
+        "width":  3400,
+        "height":  2000
+    },
+    {
+        "id":  "dekorasi-langit-02",
+        "src":  "/images/photos/_abaikan-dekorasi-langit/dekorasi-langit-02.jpg",
+        "category":  "_abaikan-dekorasi-langit",
+        "caption":  "(background langit, jangan dipakai sebagai foto proyek)",
+        "projectName":  null,
+        "location":  null,
+        "width":  1160,
+        "height":  1385
+    },
+    {
+        "id":  "dekorasi-langit-03",
+        "src":  "/images/photos/_abaikan-dekorasi-langit/dekorasi-langit-03.jpg",
+        "category":  "_abaikan-dekorasi-langit",
+        "caption":  "(background langit, jangan dipakai sebagai foto proyek)",
+        "projectName":  null,
+        "location":  null,
+        "width":  1159,
+        "height":  1571
+    },
+    {
+        "id":  "mask-01",
+        "src":  "/images/photos/_abaikan-mask/mask-01.jpg",
+        "category":  "_abaikan-mask",
+        "caption":  "(file mask/siluet teknis dari PDF, abaikan)",
+        "projectName":  null,
+        "location":  null,
+        "width":  1124,
+        "height":  1200
+    },
+    {
+        "id":  "mask-02",
+        "src":  "/images/photos/_abaikan-mask/mask-02.jpg",
+        "category":  "_abaikan-mask",
+        "caption":  "(file mask/siluet teknis dari PDF, abaikan)",
+        "projectName":  null,
+        "location":  null,
+        "width":  839,
+        "height":  1045
+    },
+    {
+        "id":  "mask-03",
+        "src":  "/images/photos/_abaikan-mask/mask-03.jpg",
+        "category":  "_abaikan-mask",
+        "caption":  "(file mask/siluet teknis dari PDF, abaikan)",
+        "projectName":  null,
+        "location":  null,
+        "width":  508,
+        "height":  635
+    },
+    {
+        "id":  "mask-04",
+        "src":  "/images/photos/_abaikan-mask/mask-04.jpg",
+        "category":  "_abaikan-mask",
+        "caption":  "(file mask/siluet teknis dari PDF, abaikan)",
+        "projectName":  null,
+        "location":  null,
+        "width":  504,
+        "height":  637
+    },
+    {
+        "id":  "mask-05",
+        "src":  "/images/photos/_abaikan-mask/mask-05.jpg",
+        "category":  "_abaikan-mask",
+        "caption":  "(file mask/siluet teknis dari PDF, abaikan)",
+        "projectName":  null,
+        "location":  null,
+        "width":  480,
+        "height":  502
+    },
+    {
+        "id":  "mask-06",
+        "src":  "/images/photos/_abaikan-mask/mask-06.jpg",
+        "category":  "_abaikan-mask",
+        "caption":  "(file mask/siluet teknis dari PDF, abaikan)",
+        "projectName":  null,
+        "location":  null,
+        "width":  501,
+        "height":  708
+    },
+    {
+        "id":  "mask-07",
+        "src":  "/images/photos/_abaikan-mask/mask-07.jpg",
+        "category":  "_abaikan-mask",
+        "caption":  "(file mask/siluet teknis dari PDF, abaikan)",
+        "projectName":  null,
+        "location":  null,
+        "width":  1600,
+        "height":  1200
+    }
+]
