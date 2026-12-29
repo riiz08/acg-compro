@@ -10,7 +10,7 @@ const seo = getSeoMeta("/proses-material");
 export const metadata: Metadata = {
   title: seo?.title,
   description: seo?.description,
-  alternates: { canonical: "/proses-material" },
+  alternates: { canonical: "/proses-material/" },
 };
 
 const STEPS = [

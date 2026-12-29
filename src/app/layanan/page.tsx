@@ -4,13 +4,16 @@ import { SERVICES } from "@/data/services";
 import { Breadcrumb } from "@/components/Breadcrumb";
 import { PreFooterCTA } from "@/components/PreFooterCTA";
 import { getSeoMeta } from "@/lib/seo";
+import { JsonLd } from "@/components/JsonLd";
+import { buildServiceSchema } from "@/lib/schema";
+import { SITE_URL } from "@/data/company";
 
 const seo = getSeoMeta("/layanan");
 
 export const metadata: Metadata = {
   title: seo?.title,
   description: seo?.description,
-  alternates: { canonical: "/layanan" },
+  alternates: { canonical: "/layanan/" },
 };
 
 const SERVICE_TAGS: Record<string, string> = {
@@ -22,8 +25,15 @@ const SERVICE_TAGS: Record<string, string> = {
 };
 
 export default function LayananIndexPage() {
+  const serviceSchema = buildServiceSchema({
+    name: seo?.h1 ?? "Layanan GRC Exterior & Interior",
+    description: seo?.description ?? "",
+    url: `${SITE_URL}/layanan/`,
+  });
+
   return (
     <>
+      <JsonLd data={serviceSchema} />
       <div className="mx-auto max-w-6xl px-4 py-12 sm:px-6 lg:px-8">
         <Breadcrumb items={[{ label: "Layanan" }]} />
 

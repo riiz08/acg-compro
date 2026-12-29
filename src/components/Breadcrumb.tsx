@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { ChevronRight } from "lucide-react";
-import { COMPANY } from "@/data/company";
+import { SITE_URL } from "@/data/company";
+import { JsonLd } from "@/components/JsonLd";
 
 export interface BreadcrumbItem {
   label: string;
@@ -9,6 +10,11 @@ export interface BreadcrumbItem {
 
 interface BreadcrumbProps {
   items: BreadcrumbItem[];
+}
+
+function normalizeUrl(href: string): string {
+  if (href === "/") return `${SITE_URL}/`;
+  return `${SITE_URL}${href.endsWith("/") ? href : `${href}/`}`;
 }
 
 export function Breadcrumb({ items }: BreadcrumbProps) {
@@ -21,16 +27,13 @@ export function Breadcrumb({ items }: BreadcrumbProps) {
       "@type": "ListItem",
       position: index + 1,
       name: item.label,
-      ...(item.href ? { item: `${COMPANY.domain}${item.href}` } : {}),
+      ...(item.href ? { item: normalizeUrl(item.href) } : {}),
     })),
   };
 
   return (
     <>
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
-      />
+      <JsonLd data={jsonLd} />
       <nav aria-label="Breadcrumb" className="mb-6 text-sm text-[var(--color-muted)]">
         <ol className="flex flex-wrap items-center gap-1.5">
           {allItems.map((item, idx) => {

@@ -4,18 +4,21 @@ import { COMPANY, getWhatsAppUrl } from "@/data/company";
 import { Breadcrumb } from "@/components/Breadcrumb";
 import { QuoteForm } from "@/components/QuoteForm";
 import { getSeoMeta } from "@/lib/seo";
+import { JsonLd } from "@/components/JsonLd";
+import { buildOrganizationSchema } from "@/lib/schema";
 
 const seo = getSeoMeta("/kontak");
 
 export const metadata: Metadata = {
   title: seo?.title,
   description: seo?.description,
-  alternates: { canonical: "/kontak" },
+  alternates: { canonical: "/kontak/" },
 };
 
 export default function KontakPage() {
   return (
     <div className="mx-auto max-w-6xl px-4 py-12 sm:px-6 lg:px-8">
+      <JsonLd data={buildOrganizationSchema()} />
       <Breadcrumb items={[{ label: "Kontak" }]} />
 
       <header className="mb-12 max-w-3xl">
