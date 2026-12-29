@@ -6,6 +6,8 @@ import { getFeaturedGalleryItems } from "@/data/gallery";
 import { QuoteForm } from "@/components/QuoteForm";
 import { PreFooterCTA } from "@/components/PreFooterCTA";
 import { getSeoMeta } from "@/lib/seo";
+import { JsonLd } from "@/components/JsonLd";
+import { buildOrganizationSchema, buildWebsiteSchema } from "@/lib/schema";
 
 const seo = getSeoMeta("/");
 
@@ -36,6 +38,8 @@ export default function HomePage() {
 
   return (
     <>
+      <JsonLd data={buildOrganizationSchema()} />
+      <JsonLd data={buildWebsiteSchema()} />
       {/* Hero Section */}
       <section className="border-b border-[var(--color-border)] bg-[var(--color-cream)] py-14 sm:py-20">
         <div className="mx-auto grid max-w-6xl items-center gap-12 px-4 sm:px-6 lg:grid-cols-12 lg:px-8">

@@ -1,3 +1,7 @@
+export const SITE_URL =
+  process.env.NEXT_PUBLIC_SITE_URL?.replace(/\/+$/, "") ||
+  "https://adiyacahayagemilang.web.id";
+
 export const COMPANY = {
   name: "PT Adiya Cahaya Gemilang",
   shortName: "ACG GRC",
@@ -19,7 +23,7 @@ export const COMPANY = {
     email: "adiyacahayagemilanggrc@gmail.com",
   },
   serviceArea: "Seluruh Indonesia",
-  domain: "https://adiyacahayagemilang.web.id",
+  domain: SITE_URL,
   logo: {
     png: "/images/logo/logo.png",
     webp: "/images/logo/logo.webp",

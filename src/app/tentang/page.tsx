@@ -5,18 +5,21 @@ import { COMPANY } from "@/data/company";
 import { Breadcrumb } from "@/components/Breadcrumb";
 import { PreFooterCTA } from "@/components/PreFooterCTA";
 import { getSeoMeta } from "@/lib/seo";
+import { JsonLd } from "@/components/JsonLd";
+import { buildOrganizationSchema } from "@/lib/schema";
 
 const seo = getSeoMeta("/tentang");
 
 export const metadata: Metadata = {
   title: seo?.title,
   description: seo?.description,
-  alternates: { canonical: "/tentang" },
+  alternates: { canonical: "/tentang/" },
 };
 
 export default function TentangPage() {
   return (
     <>
+      <JsonLd data={buildOrganizationSchema()} />
       <div className="mx-auto max-w-6xl px-4 py-12 sm:px-6 lg:px-8">
         <Breadcrumb items={[{ label: "Tentang Perusahaan" }]} />
 

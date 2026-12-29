@@ -9,7 +9,9 @@ interface PageProps {
 
 export function generateStaticParams() {
   const totalPages = Math.max(1, Math.ceil(ALL_GALLERY_ITEMS.length / ITEMS_PER_PAGE));
-  return Array.from({ length: totalPages }, (_, i) => ({ page: String(i + 1) }));
+  return Array.from({ length: Math.max(0, totalPages - 1) }, (_, i) => ({
+    page: String(i + 2),
+  }));
 }
 
 export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
@@ -17,7 +19,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   return {
     title: `Koleksi Proyek GRC - Halaman ${page} | PT Adiya Cahaya Gemilang`,
     description: `Dokumentasi hasil pekerjaan GRC PT Adiya Cahaya Gemilang halaman ${page}.`,
-    alternates: { canonical: `/koleksi/halaman/${page}` },
+    alternates: { canonical: `/proyek/halaman/${page}/` },
   };
 }
 

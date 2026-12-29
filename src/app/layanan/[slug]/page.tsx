@@ -4,9 +4,11 @@ import { notFound } from "next/navigation";
 import { CheckCircle2, ArrowRight } from "lucide-react";
 import { SERVICES, getServiceBySlug } from "@/data/services";
 import { ALL_GALLERY_ITEMS } from "@/data/gallery";
-import { COMPANY } from "@/data/company";
+import { COMPANY, SITE_URL } from "@/data/company";
 import { Breadcrumb } from "@/components/Breadcrumb";
 import { QuoteForm } from "@/components/QuoteForm";
+import { JsonLd } from "@/components/JsonLd";
+import { buildServiceSchema } from "@/lib/schema";
 import { getSeoMeta } from "@/lib/seo";
 
 const SEO_PATH_MAP: Record<string, string> = {
@@ -34,7 +36,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   return {
     title: seo?.title ?? service.seoTitle,
     description: seo?.description ?? service.metaDescription,
-    alternates: { canonical: `/layanan/${service.slug}` },
+    alternates: { canonical: `/layanan/${service.slug}/` },
   };
 }
 
@@ -48,28 +50,15 @@ export default async function ServiceDetailPage({ params }: PageProps) {
     service.galleryCategories.includes(item.category)
   ).slice(0, 6);
 
-  const serviceJsonLd = {
-    "@context": "https://schema.org",
-    "@type": "Service",
+  const serviceJsonLd = buildServiceSchema({
     name: service.title,
-    description: service.metaDescription,
-    provider: {
-      "@type": "GeneralContractor",
-      name: COMPANY.name,
-      url: COMPANY.domain,
-    },
-    areaServed: {
-      "@type": "Country",
-      name: "Indonesia",
-    },
-  };
+    description: seo?.description ?? service.metaDescription,
+    url: `${SITE_URL}/layanan/${service.slug}/`,
+  });
 
   return (
     <div className="mx-auto max-w-6xl px-4 py-12 sm:px-6 lg:px-8">
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceJsonLd) }}
-      />
+      <JsonLd data={serviceJsonLd} />
       <Breadcrumb
         items={[
           { label: "Layanan", href: "/layanan" },
@@ -130,7 +119,7 @@ export default async function ServiceDetailPage({ params }: PageProps) {
               </p>
             </div>
             <Link
-              href={`/koleksi/${service.galleryCategories[0]}`}
+              href={`/proyek/${service.galleryCategories[0]}/`}
               className="inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-wider text-[var(--color-navy)] hover:text-[var(--color-brass)]"
             >
               Lihat Semua di Koleksi <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />

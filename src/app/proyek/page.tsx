@@ -7,7 +7,7 @@ const seo = getSeoMeta("/proyek");
 export const metadata: Metadata = {
   title: seo?.title,
   description: seo?.description,
-  alternates: { canonical: "/proyek" },
+  alternates: { canonical: "/proyek/" },
 };
 
 export default function KoleksiPage() {

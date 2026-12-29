@@ -8,6 +8,8 @@ import {
 import { Breadcrumb } from "@/components/Breadcrumb";
 import { MasonryGallery } from "@/components/MasonryGallery";
 import { PreFooterCTA } from "@/components/PreFooterCTA";
+import { JsonLd } from "@/components/JsonLd";
+import { SITE_URL } from "@/data/company";
 
 export const ITEMS_PER_PAGE = 15;
 
@@ -26,6 +28,19 @@ export function CollectionView({ categorySlug, currentPage }: CollectionViewProp
 
   const basePath = categorySlug ? `/proyek/${categorySlug}` : "/proyek";
   const pageUrl = (page: number) => (page <= 1 ? basePath : `${basePath}/halaman/${page}`);
+  const currentUrl = `${SITE_URL}${pageUrl(safePage)}/`;
+
+  const imageGalleryJsonLd = {
+    "@context": "https://schema.org",
+    "@type": "ImageGallery",
+    name: categoryMeta ? categoryMeta.h1 : "Galeri Proyek GRC Kami",
+    url: currentUrl,
+    image: paginatedItems.map((item) => ({
+      "@type": "ImageObject",
+      contentUrl: `${SITE_URL}${item.src}`,
+      description: item.caption,
+    })),
+  };
 
   const breadcrumbItems = categoryMeta
     ? [{ label: "Proyek", href: "/proyek" }, { label: categoryMeta.label }]
@@ -33,6 +48,7 @@ export function CollectionView({ categorySlug, currentPage }: CollectionViewProp
 
   return (
     <>
+      <JsonLd data={imageGalleryJsonLd} />
       <div className="mx-auto max-w-6xl px-4 py-12 sm:px-6 lg:px-8">
         <Breadcrumb items={breadcrumbItems} />
 

@@ -1,5 +1,5 @@
 import type { MetadataRoute } from "next";
-import { COMPANY } from "@/data/company";
+import { SITE_URL } from "@/data/company";
 
 export const dynamic = "force-static";
 
@@ -9,6 +9,6 @@ export default function robots(): MetadataRoute.Robots {
       userAgent: "*",
       allow: "/",
     },
-    sitemap: `${COMPANY.domain}/sitemap.xml`,
+    sitemap: `${SITE_URL}/sitemap.xml`,
   };
 }

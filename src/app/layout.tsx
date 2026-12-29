@@ -5,7 +5,7 @@ import "./globals.css";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import { FloatingWhatsApp } from "@/components/FloatingWhatsApp";
-import { COMPANY } from "@/data/company";
+import { COMPANY, SITE_URL } from "@/data/company";
 
 const cormorant = Cormorant_Garamond({
   subsets: ["latin"],
@@ -22,7 +22,7 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL(COMPANY.domain),
+  metadataBase: new URL(SITE_URL),
   title: {
     default: `${COMPANY.name} | Kontraktor GRC Bogor & Jabodetabek`,
     template: `%s`,
@@ -57,28 +57,6 @@ export default function RootLayout({
 }>) {
   const gaId = process.env.NEXT_PUBLIC_GA_ID;
 
-  const organizationJsonLd = {
-    "@context": "https://schema.org",
-    "@type": "GeneralContractor",
-    name: COMPANY.name,
-    url: COMPANY.domain,
-    logo: `${COMPANY.domain}${COMPANY.logo.png}`,
-    email: COMPANY.contact.email,
-    telephone: `+${COMPANY.contact.whatsappPrimary}`,
-    address: {
-      "@type": "PostalAddress",
-      streetAddress: COMPANY.address.street,
-      addressLocality: COMPANY.address.city,
-      addressRegion: COMPANY.address.province,
-      postalCode: COMPANY.address.postalCode,
-      addressCountry: "ID",
-    },
-    areaServed: {
-      "@type": "Country",
-      name: "Indonesia",
-    },
-  };
-
   return (
     <html lang="id" className={`${cormorant.variable} ${inter.variable}`}>
       <body className="flex min-h-screen flex-col">
@@ -98,10 +76,6 @@ export default function RootLayout({
             </Script>
           </>
         )}
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationJsonLd) }}
-        />
         <Header />
         <main className="flex-1">{children}</main>
         <Footer />

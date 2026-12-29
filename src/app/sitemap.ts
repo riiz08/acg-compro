@@ -1,12 +1,12 @@
 import type { MetadataRoute } from "next";
-import { COMPANY } from "@/data/company";
+import { SITE_URL } from "@/data/company";
 import { SERVICES } from "@/data/services";
 import { GALLERY_CATEGORIES } from "@/data/gallery";
 
 export const dynamic = "force-static";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const baseUrl = COMPANY.domain;
+  const baseUrl = SITE_URL;
   const now = new Date();
 
   const staticRoutes = [

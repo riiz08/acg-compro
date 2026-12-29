@@ -19,7 +19,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   return {
     title: meta.seoTitle,
     description: meta.metaDescription,
-    alternates: { canonical: `/koleksi/${meta.slug}` },
+    alternates: { canonical: `/proyek/${meta.slug}/` },
   };
 }
 
