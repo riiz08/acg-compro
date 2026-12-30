@@ -1,10 +1,11 @@
 import type { Metadata } from "next";
 import { Cormorant_Garamond, Inter } from "next/font/google";
-import Script from "next/script";
+import { GoogleAnalytics } from "@next/third-parties/google";
 import "./globals.css";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import { FloatingWhatsApp } from "@/components/FloatingWhatsApp";
+import { ContactTracker } from "@/components/ContactTracker";
 import { COMPANY, SITE_URL } from "@/data/company";
 
 const cormorant = Cormorant_Garamond({
@@ -56,30 +57,21 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   const gaId = process.env.NEXT_PUBLIC_GA_ID;
+  const enableGa = process.env.NODE_ENV === "production" && Boolean(gaId);
 
   return (
     <html lang="id" className={`${cormorant.variable} ${inter.variable}`}>
       <body className="flex min-h-screen flex-col">
-        {gaId && (
-          <>
-            <Script
-              src={`https://www.googletagmanager.com/gtag/js?id=${gaId}`}
-              strategy="afterInteractive"
-            />
-            <Script id="ga4-init" strategy="afterInteractive">
-              {`
-                window.dataLayer = window.dataLayer || [];
-                function gtag(){dataLayer.push(arguments);}
-                gtag('js', new Date());
-                gtag('config', '${gaId}');
-              `}
-            </Script>
-          </>
-        )}
         <Header />
         <main className="flex-1">{children}</main>
         <Footer />
         <FloatingWhatsApp />
+        {enableGa && gaId && (
+          <>
+            <GoogleAnalytics gaId={gaId} />
+            <ContactTracker />
+          </>
+        )}
       </body>
     </html>
   );
